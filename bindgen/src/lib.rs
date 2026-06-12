@@ -65,7 +65,7 @@ struct BindingGenerator {
 impl uniffi_bindgen::BindingGenerator for BindingGenerator {
     type Config = gen_cs::Config;
 
-    fn new_config(&self, root_toml: &toml::Value) -> Result<Self::Config> {
+    fn new_config(&self, root_toml: &toml::value::Value) -> Result<Self::Config> {
         Ok(
             match root_toml.get("bindings").and_then(|b| b.get("csharp")) {
                 Some(v) => v.clone().try_into()?,

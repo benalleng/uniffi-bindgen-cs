@@ -6,6 +6,7 @@ use super::CodeType;
 use uniffi_bindgen::{interface::Literal, ComponentInterface};
 
 #[derive(Debug)]
+#[allow(dead_code)]
 pub struct ExternalCodeType {
     name: String,
 }
